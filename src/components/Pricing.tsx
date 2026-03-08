@@ -6,7 +6,7 @@ import { PRICING, INCLUDED_SERVICES } from "@/lib/constants";
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="bg-dark py-20 sm:py-28">
+    <section id="pricing" className="py-20 sm:py-28" style={{ background: "linear-gradient(-45deg, #0F172A, #1E3A8A, #1E40AF, #0F172A)", backgroundSize: "400% 400%", animation: "gradient-shift 15s ease infinite" }}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -39,11 +39,11 @@ export default function Pricing() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.6, delay: index * 0.15 }}
-                className="rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-sm transition-all hover:border-primary-light/30 hover:bg-white/10"
+                className="rounded-2xl border border-white/20 bg-white/10 p-8 backdrop-blur-md transition-all hover:border-primary-light/40 hover:bg-white/15 hover:shadow-lg hover:shadow-primary-light/10"
               >
                 <p className="text-sm font-medium text-primary-light">{plan.vehicle}</p>
                 <div className="mt-3 flex items-baseline">
-                  <span className="text-4xl font-bold text-white">₹{plan.price}</span>
+                  <span className="text-4xl font-bold text-white font-[family-name:var(--font-poppins)]">₹{plan.price}</span>
                   <span className="ml-2 text-sm text-white/50">/wash</span>
                 </div>
                 <ul className="mt-6 space-y-3">
@@ -56,7 +56,7 @@ export default function Pricing() {
                 </ul>
                 <a
                   href="#booking"
-                  className="mt-8 block w-full rounded-full border border-primary-light/30 py-3 text-center text-sm font-semibold text-primary-light transition-all hover:bg-primary-light hover:text-white"
+                  className="mt-8 block w-full rounded-full border border-primary-light/30 py-3 text-center text-sm font-semibold text-primary-light transition-all hover:bg-primary-light hover:text-white hover:shadow-lg hover:shadow-primary-light/20"
                 >
                   Book Now
                 </a>
@@ -78,17 +78,17 @@ export default function Pricing() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.6, delay: index * 0.15 }}
-                className="relative overflow-hidden rounded-2xl border border-primary-light/30 bg-gradient-to-b from-primary-light/10 to-primary/5 p-8 backdrop-blur-sm"
+                className="relative overflow-hidden rounded-2xl border border-primary-light/30 bg-white/10 p-8 backdrop-blur-md shadow-lg shadow-primary-light/5 hover:border-primary-light/50 hover:bg-white/15 transition-all"
               >
                 {/* Badge */}
-                <div className="absolute top-4 right-4 flex items-center gap-1 rounded-full bg-yellow-400/90 px-3 py-1 text-xs font-bold text-dark">
+                <div className="absolute top-4 right-4 flex items-center gap-1 rounded-full bg-gradient-to-r from-gold to-yellow-300 px-3 py-1 text-xs font-bold text-dark shadow-lg shadow-gold/20">
                   <Star className="h-3 w-3" />
                   {plan.badge}
                 </div>
 
                 <p className="text-sm font-medium text-primary-light">{plan.vehicle}</p>
                 <div className="mt-3 flex items-baseline">
-                  <span className="text-4xl font-bold text-white">₹{plan.price}</span>
+                  <span className="text-4xl font-bold text-white font-[family-name:var(--font-poppins)]">₹{plan.price}</span>
                   <span className="ml-2 text-sm text-white/50">/ {plan.washes} washes</span>
                 </div>
                 <p className="mt-1 text-xs text-white/40">{plan.validity} Validity</p>
@@ -102,7 +102,7 @@ export default function Pricing() {
                 </ul>
                 <a
                   href="#booking"
-                  className="mt-8 block w-full rounded-full bg-primary-light py-3 text-center text-sm font-semibold text-white shadow-lg shadow-primary-light/25 transition-all hover:bg-primary hover:shadow-xl"
+                  className="mt-8 block w-full rounded-full bg-primary-light py-3 text-center text-sm font-semibold text-white shadow-lg shadow-primary-light/25 transition-all hover:bg-primary hover:shadow-xl hover:shadow-primary/30 hover:scale-[1.02]"
                 >
                   Get Package
                 </a>

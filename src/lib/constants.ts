@@ -24,7 +24,7 @@ export const SERVICES = [
     description:
       "A comprehensive exterior wash using high-quality foam combined with full interior vacuuming. Your car gets the complete treatment from bumper to dashboard.",
     image:
-      "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800&q=80",
+      "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80",
   },
   {
     title: "Interior Deep Cleaning",
@@ -147,10 +147,20 @@ export const WHY_CHOOSE_US = [
   },
 ] as const;
 
+export const STATS = [
+  { value: 500, suffix: "+", label: "Happy Customers" },
+  { value: 1000, suffix: "+", label: "Cars Cleaned" },
+  { value: 4.9, suffix: "", label: "Star Rating" },
+  { value: 100, suffix: "%", label: "Eco-Friendly" },
+] as const;
+
 export const IMAGES = {
-  hero: "https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1920&q=80",
+  hero: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1920&q=80",
+  heroFallback: "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=1920&q=80",
   service1:
-    "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800&q=80",
+    "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&q=80",
   service2:
     "https://images.unsplash.com/photo-1507136566006-cfc505b114fc?w=800&q=80",
+  shinyCar:
+    "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80",
 } as const;
